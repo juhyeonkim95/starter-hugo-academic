@@ -48,6 +48,8 @@ sections:
     id: featured
     content:
       title: Featured Publications
+      sort_by: Date
+      sort_ascending: false
       filters:
         folders:
           - publication

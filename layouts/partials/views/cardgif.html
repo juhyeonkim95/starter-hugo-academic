@@ -48,7 +48,7 @@
     {{ if ne .MediaType.SubType "gif" }}
       {{ $image = .Resize "550x webp" }}
     {{ end }}
-    <a href="{{ $link }}" {{ $target | safeHTMLAttr }} class="card-image hover-overlay"{{ with $item.Params.image.max_width }} style="display: block; width: 100%; max-width: {{ . | safeCSS }};"{{ end }}>
+    <a href="{{ $link }}" {{ $target | safeHTMLAttr }} class="card-image hover-overlay"{{ with $item.Params.image.max_width }} style="display: block; width: 100%; max-width: {{ . | safeCSS }}; margin-left: auto; margin-right: auto;"{{ end }}>
       <img src="{{ $image.RelPermalink }}" height="{{ $image.Height }}" width="{{ $image.Width }}"
            alt="{{ $item.Title }}" class="img-responsive" loading="lazy">
     </a>

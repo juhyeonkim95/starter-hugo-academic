@@ -31,6 +31,7 @@ publication_short: ""
 # tags:
 # - Source Themes
 featured: true
+weight: 1 # Place before EventSVGF when publication dates are equal.
 
 # links:
 # - name: ""
