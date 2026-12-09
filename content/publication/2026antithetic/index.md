@@ -48,6 +48,7 @@ url_video: ''
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder. 
 image:
+  max_width: 80% # Maximum display width; adjust to e.g. 450px or 80%.
   caption: ''
   focal_point: ""
   preview_only: true
