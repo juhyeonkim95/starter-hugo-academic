@@ -1,0 +1,48 @@
+// Compact reviewer list, scoped to the Professional Service section.
+#service {
+  .section-heading p {
+    font-size: 0.9rem;
+  }
+
+  dl {
+    display: grid;
+    grid-template-columns: 7rem minmax(0, 1fr);
+    align-items: baseline;
+    gap: 1rem 1.25rem;
+    margin: 0;
+    padding: 0.25rem 0;
+  }
+
+  dt {
+    font-size: 0.85rem;
+    font-weight: 400;
+    opacity: 0.7;
+  }
+
+  dd {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  dd p {
+    margin: 0;
+  }
+
+  @media (max-width: 991.98px) {
+    .section-heading {
+      align-items: flex-start !important;
+    }
+  }
+
+  @media (max-width: 575.98px) {
+    dl {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0.25rem;
+    }
+
+    dt:not(:first-child) {
+      margin-top: 0.75rem;
+    }
+  }
+}

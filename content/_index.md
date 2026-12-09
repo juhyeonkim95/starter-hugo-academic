@@ -83,6 +83,31 @@ sections:
         [Documentation](https://falcorcomp.readthedocs.io/en/latest/) · [GitHub](https://github.com/juhyeonkim95/FalcorComp)
     design:
       columns: '2'
+  - block: markdown
+    id: talks
+    content:
+      title: Invited Talks
+      subtitle: ''
+      text: |-
+        * **SIGGRAPH Asia Invited Session** — December 8, 2026. Juhyeon Kim — [CAD/Graphics 2026](https://www.asiagraphics.org/CADGraphics2026) — Seoul, South Korea.
+        * **Monte Carlo Rendering Algorithms for Simulating Computational Cameras** — November 19, 2026. Juhyeon Kim — [Carnegie Mellon Graphics Seminar](https://graphics.cs.cmu.edu/seminar/) — Pittsburgh, PA.
+    design:
+      columns: '2'
+  - block: markdown
+    id: service
+    content:
+      title: Professional Service
+      subtitle: Reviewer
+      text: |-
+        Conferences
+        : **SIGGRAPH** (2025, 2026) · **SIGGRAPH Asia** (2026)
+
+        Journals
+        : **TVCG** · **TOG** · **TCI**
+    design:
+      columns: '2'
+      spacing:
+        padding: ['64px', '0', '64px', '0']
   - block: experience
     content:
       title: Education
