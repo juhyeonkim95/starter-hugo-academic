@@ -6,9 +6,10 @@ title: Juhyeon Kim
 first_name: Juhyeon
 last_name: Kim
 
-# Status emoji
+# Profile badge
 status:
-  icon: 🦋
+  image: jk.svg
+  alt: JK monogram
 
 # Is this the primary user of the site?
 superuser: true
@@ -48,13 +49,10 @@ education:
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
 #   form "mailto:your-email@example.com" or "/#contact" for contact widget.
 social:
-  # - icon: envelope
-  #   icon_pack: fas
-  #   link: '/#contact'
-  - icon: twitter
-    icon_pack: fab
-    link: https://twitter.com/kim47698
-    label: Follow me on Twitter
+  - icon: envelope
+    icon_pack: fas
+    link: '/#contact'
+    label: Contact me
     display:
       header: true
   - icon: graduation-cap # Alternatively, use `google-scholar` icon from `ai` icon pack

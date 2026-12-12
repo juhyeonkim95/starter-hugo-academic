@@ -1,3 +1,15 @@
+.avatar-status-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+// Keep the contact address readable on small screens.
+#contact a[href^="mailto:"] {
+  overflow-wrap: anywhere;
+}
+
 // Compact reviewer list, scoped to the Professional Service section.
 #service {
   .section-heading p {

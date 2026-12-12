@@ -48,6 +48,7 @@ sections:
     id: featured
     content:
       title: Featured Publications
+      count: 0 # Show all featured papers; use a positive number to limit the list.
       sort_by: Date
       sort_ascending: false
       filters:
@@ -203,5 +204,15 @@ sections:
         {{< gallery album="render" show_captions="true" >}}
     design:
       columns: '1'
+  - block: markdown
+    id: contact
+    content:
+      title: Contact
+      text: |-
+        Feel free to get in touch about research, collaborations, or opportunities in rendering.
+
+        **Email:** [juhyeon.kim.gr@dartmouth.edu](mailto:juhyeon.kim.gr@dartmouth.edu)
+    design:
+      columns: '2'
 
 ---
