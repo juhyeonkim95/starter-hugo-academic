@@ -90,6 +90,7 @@ sections:
       title: Invited Talks
       subtitle: ''
       text: |-
+        * **Monte Carlo Rendering Algorithms for Simulating Computational Cameras** — December 18, 2026. Juhyeon Kim — POSTECH — Pohang, South Korea.
         * **SIGGRAPH Asia Invited Session** — December 8, 2026. Juhyeon Kim — [CAD/Graphics 2026](https://www.asiagraphics.org/CADGraphics2026) — Seoul, South Korea.
         * **Monte Carlo Rendering Algorithms for Simulating Computational Cameras** — November 19, 2026. Juhyeon Kim — [Carnegie Mellon Graphics Seminar](https://graphics.cs.cmu.edu/seminar/) — Pittsburgh, PA.
     design:
